@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodBridge - Food Waste Reduction Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                🍱 FoodBridge
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#food">Available Food</a></li>
+                <li><a href="#dashboard">Impact</a></li>
+            </ul>
+
+            <button class="donate-btn" onclick="scrollToDonation()">
+                Donate Food
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">REDUCE WASTE • SHARE FOOD • CREATE IMPACT</p>
+
+            <h1>
+                Give Surplus Food<br>
+                <span>A Second Chance.</span>
+            </h1>
+
+            <p class="hero-text">
+                FoodBridge connects restaurants, event organizers and
+                individuals with NGOs and people who need food.
+                Together, we can reduce food waste and fight hunger.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="primary-btn" onclick="scrollToDonation()">
+                    Donate Surplus Food
+                </button>
+
+                <button class="secondary-btn" onclick="showFood()">
+                    Find Available Food
+                </button>
+            </div>
+
+        </div>
+
+
+        <div class="hero-card">
+
+            <div class="food-icon">
+                🍲
+            </div>
+
+            <h2>Small Action.</h2>
+            <h2>Big Impact.</h2>
+
+            <p>
+                Every meal saved from being wasted
+                can make a difference.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <div class="section-title">
+            <p>WHY FOODBRIDGE?</p>
+            <h2>Turning Surplus Food Into Social Impact</h2>
+        </div>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <div class="feature-icon">🍽️</div>
+                <h3>Donate Food</h3>
+                <p>
+                    Restaurants, events and individuals can
+                    easily list surplus food before it goes to waste.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤝</div>
+                <h3>Connect</h3>
+                <p>
+                    NGOs and volunteers can discover nearby
+                    food donations and arrange pickups.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🌍</div>
+                <h3>Create Impact</h3>
+                <p>
+                    Track how much food has been rescued
+                    and how many people have been served.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Impact Dashboard -->
+    <section class="dashboard" id="dashboard">
+
+        <div class="section-title">
+            <p>OUR IMPACT</p>
+            <h2>Together We Can Make A Difference</h2>
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon">🍱</div>
+                <h2 id="foodSaved">1,250</h2>
+                <p>Meals Saved</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <h2 id="peopleServed">980</h2>
+                <p>People Served</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🏪</div>
+                <h2>86</h2>
+                <p>Food Donors</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🤝</div>
+                <h2>42</h2>
+                <p>NGO Partners</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Available Food -->
+    <section class="food-section" id="food">
+
+        <div class="section-title">
+            <p>AVAILABLE DONATIONS</p>
+            <h2>Food Available Near You</h2>
+        </div>
+
+        <div class="food-container">
+
+            <div class="food-card">
+
+                <div class="food-image">
+                    🍛
+                </div>
+
+                <div class="food-info">
+
+                    <h3>Vegetable Rice & Curry</h3>
+
+                    <p>📍 KR Puram</p>
+
+                    <p>🍱 Quantity: 25 meals</p>
+
+                    <p class="time">⏰ Available until 8:00 PM</p>
+
+                    <button onclick="requestFood('Vegetable Rice & Curry')">
+                        Request Food
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <div class="food-image">
+                    🥪
+                </div>
+
+                <div class="food-info">
+
+                    <h3>Sandwiches</h3>
+
+                    <p>📍 Hoodi</p>
+
+                    <p>🍱 Quantity: 15 meals</p>
+
+                    <p class="time">⏰ Available until 7:30 PM</p>
+
+                    <button onclick="requestFood('Sandwiches')">
+                        Request Food
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <div class="food-image">
+                    🍚
+                </div>
+
+                <div class="food-info">
+
+                    <h3>Lemon Rice</h3>
+
+                    <p>📍 Whitefield</p>
+
+                    <p>🍱 Quantity: 30 meals</p>
+
+                    <p class="time">⏰ Available until 9:00 PM</p>
+
+                    <button onclick="requestFood('Lemon Rice')">
+                        Request Food
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+<!-- Donation Section -->
+<section class="donation" id="donation">
+
+    <div class="donation-container">
+
+        <div class="section-title">
+            <p>DONATE SURPLUS FOOD</p>
+            <h2>Help Someone Through Your Extra Food</h2>
+            <p class="form-description">
+                Enter the details below and your donation will be
+                added to the available food list.
+            </p>
+        </div>
+
+        <form id="donationForm">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="donorName">Donor / Organization Name</label>
+                    <input
+                        type="text"
+                        id="donorName"
+                        placeholder="Example: ABC Restaurant"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="foodName">Food Name</label>
+                    <input
+                        type="text"
+                        id="foodName"
+                        placeholder="Example: Vegetable Rice"
+                        required
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="foodType">Food Type</label>
+
+                    <select id="foodType" required>
+
+                        <option value="">Select food type</option>
+                        <option value="Vegetarian">Vegetarian</option>
+                        <option value="Non-Vegetarian">Non-Vegetarian</option>
+                        <option value="Snacks">Snacks</option>
+                        <option value="Bakery">Bakery</option>
+                        <option value="Fruits">Fruits</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="quantity">Number of Meals</label>
+
+                    <input
+                        type="number"
+                        id="quantity"
+                        min="1"
+                        placeholder="Example: 25"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="location">Pickup Location</label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="Example: KR Puram"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="availableUntil">Available Until</label>
+
+                    <input
+                        type="time"
+                        id="availableUntil"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="contact">Contact Number</label>
+
+                <input
+                    type="tel"
+                    id="contact"
+                    placeholder="Enter contact number"
+                    pattern="[0-9]{10}"
+                    required
+                >
+
+            </div>
+
+
+            <button type="submit" class="submit-btn">
+                🍱 Add Food Donation
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>🍱 FoodBridge</h2>
+
+            <p>
+                Reducing food waste. Connecting communities.
+            </p>
+
+            <p class="copyright">
+                © 2026 FoodBridge. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
